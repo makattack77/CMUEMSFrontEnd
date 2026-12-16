@@ -1,0 +1,163 @@
+body {
+  min-height: 100px;
+  padding-top: 0 !important;
+  padding-right: 0 !important;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.42857143;
+  color: #333;
+  background-color: #fff;
+  margin: 0;
+}
+
+th {
+  font-weight: bold;
+}
+
+dd {
+  padding-left: 1em;
+  font-size: 95%;
+}
+
+.img-fade {
+  animation: fadein 2.5s;
+}
+
+@keyframes fadein {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.img-center {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.jumbotron {
+  background-color: #900;
+  color: #fff;
+  margin-bottom: 0 !important;
+  margin-top: 10px !important;
+}
+
+.jumbotron h3 {
+  font-weight: 100;
+  font-size: 30px;
+  color: #fff;
+  font-family: 'Varela Round', sans-serif;
+}
+
+.jumbotron p {
+  font-weight: 100;
+  font-size: 15px;
+  color: #fff;
+  font-family: 'Varela Round', sans-serif;
+}
+
+.jumbotron a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.jumbotron a:hover {
+  color: #000;
+}
+
+a.nounderline {
+  text-decoration: none;
+}
+
+.navbar-brand {
+  padding-right: 50px;
+  padding-top: 5px !important;
+  background-color: #900 !important;
+}
+
+.navbar-combine {
+  text-align: center;
+  margin-top: 6px;
+  margin-bottom: -2px;
+  padding-right: 20px;
+}
+
+.navbar-fixed-top {
+  margin-bottom: 0 !important;
+  background-color: #900 !important;
+}
+
+.nav .open > a {
+  background-color: transparent !important;
+}
+
+.navbar-combine ul.dropdown-menu {
+  background-color: #900;
+}
+
+.dropdown-menu > li > a:focus, .dropdown-menu > li > a:hover {
+  background-color: #444;
+}
+
+.navbar-nav .open .dropdown-menu > li > a,
+.navbar-default .navbar-nav .open .dropdown-menu > li > a,
+.navbar-combine ul.dropdown-menu > li > a {
+  color: #eee;
+}
+
+.navbar-combine ul.dropdown-menu > li > a:hover {
+  color: #000;
+}
+
+.navbar-combine ul.dropdown-menu li i.fa {
+  margin-right: 1em;
+}
+
+.navbar a {
+  color: #fff;
+  margin-bottom: 0;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  color: #fff;
+  margin-bottom: 0;
+  text-decoration: underline;
+}
+
+#main_content {
+  padding-top: 48px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  width: 90%;
+}
+
+ul.bulleted-list {
+  list-style: disc outside none;
+  padding-left: 20px;
+}
+
+.bs-callout {
+  padding: 20px;
+  margin: 20px 0;
+  border: 1px solid #eee;
+  border-left-width: 5px;
+  border-radius: 3px;
+}
+
+.price-table, .price-table th, .price-table td {
+  border: 1px solid black;
+  padding-right: 5px;
+  padding-left: 5px;
+}
+
+@media (min-width: 768px) {
+  .container {
+    width: auto;
+  }
+}
+
+footer {
+  width: 100%;
+  padding: 15px 20px 15px 20px;
+  background-color: #900;
+  color: white;
+}
